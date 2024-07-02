@@ -5,9 +5,9 @@ const dbCourses = require("./courses.json");
 const dbCategories = require("./categories.json");
 const dbAdmin = require("./admin.json");
 const { DB_PORT } = process.env;
-const PORT = DB_PORT || 5432;
+const PORT = DB_PORT || 3001;
 
-conn.sync({ force: false }).then(() => {
+conn.sync({ force: true }).then(() => {
   server.listen(PORT, () => {
     console.log("%s listening at", PORT);
     dbCategories.categories.map((category) => {

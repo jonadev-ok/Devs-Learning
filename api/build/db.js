@@ -1,5 +1,5 @@
 "use strict";
-require("dotenv").config({ path: __dirname + "/.env" });
+require("dotenv").config();
 const { Sequelize } = require("sequelize");
 const fs = require("fs");
 const path = require("path");
